@@ -1,0 +1,30 @@
+
+import random
+
+questions = [
+    "Tell me about yourself",
+    "What is Python?",
+    "Explain OOP concepts",
+    "What are your strengths?",
+    "Why should we hire you?"
+]
+
+def evaluate_answer(answer):
+    if len(answer) < 20:
+        return "❌ Too short answer. Try explaining more."
+    elif "I don't know" in answer:
+        return "⚠ Try to attempt the question."
+    else:
+        return "✅ Good answer! Improve with examples."
+
+print("AI Interview Simulator Started 🚀")
+print(random.choice(questions))
+
+user_answer = input("Your Answer: ")
+
+print(evaluate_answer(user_answer))
+
+
+
+
+
